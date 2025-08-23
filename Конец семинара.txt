@@ -1,0 +1,191 @@
+reminder-bot@reminderbot-VirtualBox:~$ cd cur
+reminder-bot@reminderbot-VirtualBox:~/cur$ php8.2 /home/reminder-bot/cur/runner -c handle_events_daemon
+reminder-bot@reminderbot-VirtualBox:~/cur$ sudo supervisorctl tail -f worker:worker_00
+[sudo] password for reminder-bot:         
+==> Press Ctrl-C to exit <==
+uld not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+Could not open input file: /home/reminder-bot/cur/runner
+^C
+reminder-bot@reminderbot-VirtualBox:~/cur$ ^[[200~namei -l /home/reminder-bot/cur/runner~
+namei: command not found
+reminder-bot@reminderbot-VirtualBox:~/cur$ namei -l /home/reminder-bot/cur/runner
+f: /home/reminder-bot/cur/runner
+drwxr-xr-x root         root         /
+drwxr-xr-x root         root         home
+drwxr-x--- reminder-bot reminder-bot reminder-bot
+drwx------ reminder-bot reminder-bot cur
+-rw-rw-rw- reminder-bot reminder-bot runner
+reminder-bot@reminderbot-VirtualBox:~/cur$ sudo -u www-data ls -la /home/reminder-bot/cur/runner
+sudo -u www-data cat /home/reminder-bot/cur/runner
+ls: cannot access '/home/reminder-bot/cur/runner': Permission denied
+cat: /home/reminder-bot/cur/runner: Permission denied
+reminder-bot@reminderbot-VirtualBox:~/cur$ ls -la /home/
+ls -la /home/reminder-bot/
+ls -la /home/reminder-bot/cur/
+total 12
+drwxr-xr-x  3 root         root         4096 Mar 12  2024 .
+drwxr-xr-x 19 root         root         4096 Mar 12  2024 ..
+drwxr-x--- 21 reminder-bot reminder-bot 4096 Aug 23 22:51 reminder-bot
+total 168
+drwxr-x--- 21 reminder-bot reminder-bot  4096 Aug 23 22:51  .
+drwxr-xr-x  3 root         root          4096 Mar 12  2024  ..
+-rw-------  1 reminder-bot reminder-bot    67 Aug 23 22:51  .Xauthority
+-rw-------  1 reminder-bot reminder-bot  6510 Aug 23 23:03  .bash_history
+-rw-r--r--  1 reminder-bot reminder-bot   220 Mar 12  2024  .bash_logout
+-rw-r--r--  1 reminder-bot reminder-bot  3793 Mar 12  2024  .bashrc
+drwx------ 14 reminder-bot reminder-bot  4096 Aug 23 21:56  .cache
+drwxr-xr-x 21 reminder-bot reminder-bot  4096 Aug 23 22:52  .config
+-rw-r--r--  1 reminder-bot reminder-bot    22 Mar 12  2024  .gtkrc-2.0
+-rw-r--r--  1 reminder-bot reminder-bot   516 Mar 12  2024  .gtkrc-xfce
+drwxrwxr-x  3 reminder-bot reminder-bot  4096 Mar 12  2024  .java
+drwxrwxr-x  4 reminder-bot reminder-bot  4096 Mar 12  2024  .linuxmint
+drwxrwxr-x  4 reminder-bot reminder-bot  4096 Mar 12  2024  .local
+drwx------  4 reminder-bot reminder-bot  4096 Mar 12  2024  .mozilla
+drwx------  3 reminder-bot reminder-bot  4096 Mar 12  2024  .pki
+-rw-rw-r--  1 reminder-bot reminder-bot   911 Mar 12  2024  .profile
+-rw-r--r--  1 reminder-bot reminder-bot   807 Mar 12  2024  .profile.bak
+-rw-------  1 reminder-bot reminder-bot   302 Aug 23 20:57  .sqlite_history
+-rw-r--r--  1 reminder-bot reminder-bot     0 Mar 12  2024  .sudo_as_admin_successful
+-rw-r-----  1 reminder-bot reminder-bot     5 Aug 23 22:51  .vboxclient-clipboard.pid
+-rw-r-----  1 reminder-bot reminder-bot     5 Aug 23 22:51  .vboxclient-draganddrop.pid
+-rw-r-----  1 reminder-bot reminder-bot     5 Aug 23 22:51  .vboxclient-seamless.pid
+-rw-r-----  1 reminder-bot reminder-bot     5 Aug 23 22:51  .vboxclient-vmsvga-session-tty7.pid
+drwxrwxr-x  4 reminder-bot reminder-bot  4096 Mar 12  2024  .vscode
+-rw-------  1 reminder-bot reminder-bot 10603 Aug 23 22:52  .xsession-errors
+-rw-------  1 reminder-bot reminder-bot 13789 Aug 23 22:24  .xsession-errors.old
+drwxrwxr-x  3 reminder-bot reminder-bot  4096 Mar 12  2024  Postman
+drwx------  7 reminder-bot reminder-bot  4096 Aug 23 23:04  cur
+drwxrwxr-x  2 reminder-bot reminder-bot  4096 Mar 12  2024  tmp
+drwxr-xr-x  2 reminder-bot reminder-bot  4096 Mar 12  2024  Видео
+drwxr-xr-x  2 reminder-bot reminder-bot  4096 Mar 12  2024  Документы
+drwxr-xr-x  3 reminder-bot reminder-bot  4096 Mar 12  2024  Загрузки
+drwxr-xr-x  2 reminder-bot reminder-bot  4096 Mar 12  2024  Изображения
+drwxr-xr-x  2 reminder-bot reminder-bot  4096 Mar 12  2024  Музыка
+drwxr-xr-x  2 reminder-bot reminder-bot  4096 Mar 12  2024  Общедоступные
+drwxr-xr-x  2 reminder-bot reminder-bot  4096 Aug 23 23:04 'Рабочий стол'
+drwxr-xr-x  2 reminder-bot reminder-bot  4096 Mar 12  2024  Шаблоны
+total 2912
+drwx------  7 reminder-bot reminder-bot    4096 Aug 23 23:04 .
+drwxr-x--- 21 reminder-bot reminder-bot    4096 Aug 23 22:51 ..
+-rw-rw-rw-  1 reminder-bot reminder-bot      76 Aug 23 21:55 .env
+-rw-rw-rw-  1 reminder-bot reminder-bot      45 Aug 23 18:18 .gitignore
+drwx------  3 reminder-bot reminder-bot    4096 Aug 23 18:18 .idea
+-rw-rw-rw-  1 reminder-bot reminder-bot      17 Aug 23 18:18 README.md
+drwx------  8 reminder-bot reminder-bot    4096 Aug 23 18:18 app
+-rw-rw-rw-  1 reminder-bot reminder-bot      22 Aug 23 23:04 cache.txt
+-rw-rw-rw-  1 reminder-bot reminder-bot     816 Aug 23 18:18 composer.json
+-rw-rw-rw-  1 reminder-bot reminder-bot   81985 Aug 23 18:18 composer.lock
+-rw-rw-rw-  1 reminder-bot reminder-bot 2837394 Aug 23 18:18 composer.phar
+drwx------  2 reminder-bot reminder-bot    4096 Aug 23 22:54 database
+-rw-rw-rw-  1 reminder-bot reminder-bot      91 Aug 23 23:03 runner
+-rw-rw-rw-  1 reminder-bot reminder-bot     244 Aug 23 18:18 systemctl-worker.conf
+drwx------  2 reminder-bot reminder-bot    4096 Aug 23 18:18 tests
+drwx------ 16 reminder-bot reminder-bot    4096 Aug 23 18:18 vendor
+reminder-bot@reminderbot-VirtualBox:~/cur$ sudo chmod o+x /home/reminder-bot/
+sudo chmod o+x /home/reminder-bot/cur/
+reminder-bot@reminderbot-VirtualBox:~/cur$ sudo supervisorctl reread
+sudo supervisorctl update
+sudo supervisorctl restart worker:worker_00
+sudo supervisorctl status
+No config updates to processes
+worker:worker_00: stopped
+worker:worker_00: ERROR (spawn error)
+worker:worker_00                 BACKOFF   Exited too quickly (process log may have details)
+reminder-bot@reminderbot-VirtualBox:~/cur$ sudo supervisorctl tail worker:worker_00
+ot/cur/runner on line 4
+PHP Warning:  require(/home/reminder-bot/cur/app/bootstrap.php): Failed to open stream: Permission denied in /home/reminder-bot/cur/runner on line 4
+PHP Fatal error:  Uncaught Error: Failed opening required '/home/reminder-bot/cur/app/bootstrap.php' (include_path='.:/usr/share/php') in /home/reminder-bot/cur/runner:4
+Stack trace:
+#0 {main}
+  thrown in /home/reminder-bot/cur/runner on line 4
+PHP Warning:  require(/home/reminder-bot/cur/app/bootstrap.php): Failed to open stream: Permission denied in /home/reminder-bot/cur/runner on line 4
+PHP Fatal error:  Uncaught Error: Failed opening required '/home/reminder-bot/cur/app/bootstrap.php' (include_path='.:/usr/share/php') in /home/reminder-bot/cur/runner:4
+Stack trace:
+#0 {main}
+  thrown in /home/reminder-bot/cur/runner on line 4
+PHP Warning:  require(/home/reminder-bot/cur/app/bootstrap.php): Failed to open stream: Permission denied in /home/reminder-bot/cur/runner on line 4
+PHP Fatal error:  Uncaught Error: Failed opening required '/home/reminder-bot/cur/app/bootstrap.php' (include_path='.:/usr/share/php') in /home/reminder-bot/cur/runner:4
+Stack trace:
+#0 {main}
+  thrown in /home/reminder-bot/cur/runner on line 4
+PHP Warning:  require(/home/reminder-bot/cur/app/bootstrap.php): Failed to open stream: Permission denied in /home/reminder-bot/cur/runner on line 4
+PHP Fatal error:  Uncaught Error: Failed opening required '/home/reminder-bot/cur/app/bootstrap.php' (include_path='.:/usr/share/php') in /home/reminder-bot/cur/runner:4
+Stack trace:
+#0 {main}
+  thrown in /home/reminder-bot/cur/runner on line 4
+
+reminder-bot@reminderbot-VirtualBox:~/cur$ sudo nano /etc/supervisor/conf.d/bot.conf
+reminder-bot@reminderbot-VirtualBox:~/cur$ sudo supervisorctl reread
+sudo supervisorctl update
+sudo supervisorctl restart worker:worker_00
+sudo supervisorctl status
+worker: changed
+worker: stopped
+worker: updated process group
+worker:worker_00: stopped
+worker:worker_00: started
+worker:worker_00                 RUNNING   pid 3780, uptime 0:00:01
+reminder-bot@reminderbot-VirtualBox:~/cur$ sudo supervisorctl status
+worker:worker_00                 RUNNING   pid 3780, uptime 0:00:39
+reminder-bot@reminderbot-VirtualBox:~/cur$ 
