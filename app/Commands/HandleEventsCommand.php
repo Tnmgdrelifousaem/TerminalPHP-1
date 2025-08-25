@@ -10,6 +10,8 @@ use App\EventSender\EventSender;
 
 use App\Models\Event;
 
+use App\Telegram\TelegramApiImpl;
+
 //use App\Models\EventDto;
 
 class HandleEventsCommand extends Command
@@ -34,13 +36,12 @@ class HandleEventsCommand extends Command
 
         $events = $event->select();
 
-        $eventSender = new EventSender();
+        $eventSender = new EventSender(new TelegramApiImpl($this->app->env('TELEGRAM_TOKEN')));
 
         foreach ($events as $event) {
-
             if ($this->shouldEventBeRan($event)) {
 
-                $eventSender->sendMessage($event->receiverId, $event->text);
+                $eventSender->sendMessage($event['receiver_id'], $event['text']);
 
             }
 
@@ -60,16 +61,17 @@ class HandleEventsCommand extends Command
         $currentMonth = date("m");
 
         $currentWeekday = date("w");
+        //var_dump(123, (int)$currentMinute, (int)$currentHour, (int)$currentDay, (int)$currentMonth, (int)$currentWeekday);
+        //die(var_dump(999, $event['minute'], $event['hour'], $event['day'], $event['month'], $event['day_of_week']));
+        return ((int)$event['minute'] === (int)$currentMinute &&
 
-        return ($event['minute'] === $currentMinute &&
+            (int)$event['hour'] === (int)$currentHour &&
 
-            $event['hour'] === $currentHour &&
+            (int)$event['day'] === (int)$currentDay &&
 
-            $event['day'] === $currentDay &&
+            (int)$event['month'] === (int)$currentMonth &&
 
-            $event['month'] === $currentMonth &&
-
-            $event['weekDay'] === $currentWeekday);
+            (int)$event['day_of_week'] === (int)$currentWeekday);
     }
 
 }
