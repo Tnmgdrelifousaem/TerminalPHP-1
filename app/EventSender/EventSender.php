@@ -1,10 +1,37 @@
 <?php
 namespace App\EventSender;
 
-class EventSender
+use App\Queue\Queue;
+use App\Queue\Queueable;
+use App\Telegram\TelegramApi;
+
+class EventSender implements Queueable
 {
-    public function sendMessage(string $receiver, string $message)
+    private string $receiver;
+    private string $message;
+    private Queue $queue;
+    
+    public function __construct(
+        private TelegramApi $telegram,
+        Queue $queue
+    ) {
+        $this->queue = $queue;
+    }
+    
+    public function sendMessage(string $receiver, string $message): void
     {
-        echo date('d.m.y H:i') . " Я отправил сообщение $message получателю с id $receiver\n";
+        $this->toQueue($receiver, $message);
+    }
+    
+    public function handle(): void
+    {
+        $this->telegram->sendMessage($this->receiver, $this->message);
+    }
+    
+    public function toQueue(...$args): void
+    {
+        $this->receiver = $args[0];
+        $this->message = $args[1];
+        $this->queue->sendMessage(serialize($this));
     }
 }
